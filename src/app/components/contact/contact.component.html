@@ -1,0 +1,28 @@
+<section class="contact-section">
+  <h2>Contact Me</h2>
+  <form (ngSubmit)="onSubmit()" #contactForm="ngForm" class="contact-form">
+    <label>
+      Name:
+      <input type="text" name="name" ngModel required />
+    </label>
+
+    <label>
+      Email:
+      <input type="email" name="email" ngModel required />
+    </label>
+
+    <label>
+      Message:
+      <textarea name="message" rows="4" ngModel required></textarea>
+    </label>
+
+    <button type="submit" [disabled]="!contactForm.valid">Send</button>
+  </form>
+
+  <div class="extra-contact">
+    <p>Or reach me at:</p>
+    <p><a href="mailto:yourname@email.com">yourname@email.com</a></p>
+    <p><a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a></p>
+    <p><a href="https://github.com/yourusername" target="_blank">GitHub</a></p>
+  </div>
+</section>
