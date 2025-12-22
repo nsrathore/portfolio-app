@@ -1,0 +1,10 @@
+<nav>
+  <a
+    *ngFor="let route of navRoutes"
+    [routerLink]="route.path"
+    routerLinkActive="active"
+    [routerLinkActiveOptions]="{ exact: true }"
+  >
+    {{ route.data?.['label'] }}
+  </a>
+</nav>

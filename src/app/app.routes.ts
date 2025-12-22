@@ -5,9 +5,9 @@ import { SkillsComponent } from './components/skills/skills.component';
 import { ContactComponent } from './components/contact/contact.component';
 
 export const routes: Routes = [
-  { path: 'about', component: AboutComponent },
-  { path: 'projects', component: ProjectsComponent },
-  { path: 'skills', component: SkillsComponent },
-  { path: 'contact', component: ContactComponent },
+  { path: 'about', component: AboutComponent, data: { label: 'About' }},
+  { path: 'projects', component: ProjectsComponent, data: { label: 'Projects' } },
+  { path: 'skills', component: SkillsComponent, data: { label: 'Skills' } },
+  { path: 'contact', component: ContactComponent, data: { label: 'Contact' } },
   { path: '', redirectTo: '/about', pathMatch: 'full' }
 ];
